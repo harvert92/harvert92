@@ -32,7 +32,7 @@ My troubleshooting workflow: document symptoms, collect evidence, test one hypot
 
 ## Military technical experience
 
-**U.S. Army — PATRIOT Operator/Maintainer (14T) | 2014–2021**
+**U.S. Army — PATRIOT Operator/Maintainer (14T) | September 2014–March 2022**
 
 - Equipment operation, maintenance and readiness in a team-based technical environment.
 - Experience training personnel, documenting work and communicating operational status.
