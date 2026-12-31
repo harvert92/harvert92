@@ -23,8 +23,10 @@ These entries reflect completed coursework and training, not claims of professio
 
 ## Technical skills and interests
 
-- **Programming:** Python, HTML, CSS, JavaScript fundamentals
-- **Databases and web development:** MySQL, Django, CRUD applications
+- **Programming and data analysis:** Python, object-oriented programming, pandas, CSV processing and exception handling
+- **Development tools:** Anaconda, Jupyter Notebook, Spyder and SQL Workbench
+- **Databases:** SQL, MySQL, database connectivity and CRUD operations using Python
+- **Web development:** HTML5, CSS, Django and JavaScript fundamentals
 - **Networking:** TCP/IP, subnetting, routing and switching fundamentals; Cisco Packet Tracer
 - **Systems administration:** Red Hat Enterprise Linux coursework, Linux command-line fundamentals, Windows troubleshooting and hardware diagnostics
 - **Infrastructure automation:** Ansible coursework and Python scripting fundamentals
@@ -44,7 +46,12 @@ My troubleshooting workflow is to document the symptoms, collect evidence, test 
 
 - **CoreStride** — A PC diagnostics and IT education project in development. Source code is currently private.
 - **Personal portfolio website** — A Django project with project management and database integration.
-- **Python projects** — Coursework and practice projects involving data analysis, automation, and object-oriented programming.
+- **MySQL and Python CRUD application** — Coursework covering database connectivity and creating, reading, updating and deleting records.
+- **Hospital Management System** — Python object-oriented programming and custom exception handling practice.
+- **Urban Pulse Traffic** — CSV data processing and analysis using Python and pandas.
+- **HTML5 and CSS websites** — Coursework covering web page structure, navigation, styling and layout.
+
+These coursework summaries describe learning projects; source code is not included unless separately published.
 
 ## Connect with me
 
