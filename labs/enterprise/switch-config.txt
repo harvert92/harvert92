@@ -1,0 +1,37 @@
+enable
+configure terminal
+hostname LAB-SW1
+vlan 10
+ name STAFF
+ exit
+interface FastEthernet0/1
+ description Staff-PC
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+ exit
+vlan 20
+ name IT
+ exit
+interface FastEthernet0/2
+ description IT-PC
+ switchport mode access
+ switchport access vlan 20
+ no shutdown
+ exit
+vlan 30
+ name SERVERS
+ exit
+interface FastEthernet0/3
+ description Lab-Server
+ switchport mode access
+ switchport access vlan 30
+ no shutdown
+ exit
+interface GigabitEthernet0/1
+ description Trunk-to-LAB-R1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+ exit
+end
