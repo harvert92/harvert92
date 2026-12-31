@@ -1,3 +1,5 @@
+![Harvert Abreu — Learn. Build. Solve.](assets/banner.svg)
+
 # Hi, I'm Harvert Abreu
 
 **U.S. Army Veteran | Information Technology Student | Technical Problem Solver**
@@ -15,6 +17,15 @@ I enjoy figuring out how technology works, troubleshooting technical problems, a
 - **Databases and web development:** MySQL, Django, CRUD applications
 - **IT:** Windows troubleshooting, hardware diagnostics, system administration, and networking fundamentals
 - **Currently exploring:** Cybersecurity, automation, and practical AI applications
+
+## Featured portfolio work
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Windows workstation stability case study](case-studies/windows-stability.md) | Evidence collection, crash triage, hypothesis testing, escalation and verification |
+| [System Snapshot](tools/system-snapshot/README.md) | Python fundamentals, command-line design, structured JSON output and unit tests |
+
+My troubleshooting workflow is to document the symptoms, collect evidence, test one hypothesis at a time, and verify the outcome.
 
 ## Projects
 
