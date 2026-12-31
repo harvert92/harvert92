@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Harvert Abreu
 
-<!--
-**harvert92/harvert92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**U.S. Army Veteran | Information Technology Student | Technical Problem Solver**
 
-Here are some ideas to get you started:
+I enjoy figuring out how technology works, troubleshooting technical problems, and building tools that make technology easier for people to understand. I bring a hands-on approach to learning and a background in equipment maintenance, team leadership, and operational readiness.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+- **University of Massachusetts Boston** — B.S. in Information Technology, starting Spring 2027
+- **Bunker Hill Community College** — Associate degree in Information Technology, 2026
+
+## Technical skills and interests
+
+- **Programming:** Python, HTML, CSS, JavaScript fundamentals
+- **Databases and web development:** MySQL, Django, CRUD applications
+- **IT:** Windows troubleshooting, hardware diagnostics, system administration, and networking fundamentals
+- **Currently exploring:** Cybersecurity, automation, and practical AI applications
+
+## Projects
+
+- **CoreStride** — A PC diagnostics and IT education project in development. Source code is currently private.
+- **Personal portfolio website** — A Django project with project management and database integration.
+- **Python projects** — Coursework and practice projects involving data analysis, automation, and object-oriented programming.
+
+## Connect with me
+
+I'm interested in early-career IT opportunities, technical troubleshooting, and collaborating with people who enjoy building useful technology.
+
+[LinkedIn](https://www.linkedin.com/in/harvert-abreu-58030b1a5/)
