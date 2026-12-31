@@ -12,6 +12,7 @@ I'm pursuing early-career **IT support, network operations, systems administrati
 
 | Project | What it demonstrates |
 | --- | --- |
+| [Enterprise IT Home Lab](labs/enterprise/README.md) | In-progress Packet Tracer enterprise network design, VLANs, routing and simulated incident practice; hands-on execution pending |
 | [Windows workstation stability case study](case-studies/windows-stability.md) | Hardware and Windows troubleshooting, evidence collection, crash triage, escalation and verification |
 | [Infrastructure Support Lab](labs/infrastructure/README.md) | Network diagnostics, subnetting, TCP, simulated help desk tickets and data center incidents |
 | [System Snapshot](tools/system-snapshot/README.md) | Python automation fundamentals, read-only system information, JSON output and unit testing |
