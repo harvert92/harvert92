@@ -23,7 +23,7 @@ My troubleshooting workflow: document symptoms, collect evidence, test one hypot
 
 | Discipline | Coursework, tools and practical learning |
 | --- | --- |
-| IT support & hardware | Windows troubleshooting, PC hardware diagnostics, incident documentation |
+| IT support & hardware | Windows troubleshooting, PC hardware diagnostics, incident documentation; Zendesk support, messaging and voice training |
 | Networking | TCP/IP, subnetting, routing and switching fundamentals, Cisco Packet Tracer |
 | Systems administration | Red Hat Enterprise Linux coursework, Linux command line, users, permissions and services |
 | Infrastructure automation | Ansible coursework, Python scripting and exception handling |
@@ -48,6 +48,20 @@ My troubleshooting workflow: document symptoms, collect evidence, test one hypot
 
 Coursework and training are listed separately from professional certifications.
 
+## Verified digital training badges
+
+| Issuer | Badge | Issued |
+| --- | --- | --- |
+| Red Hat | Red Hat Enterprise Linux Automation with Ansible (RH294 - RHA), v9.0 | Nov 30, 2025 |
+| Red Hat | Red Hat System Administration II (RH134 - RHA), v9.3 | May 15, 2025 |
+| Red Hat | Red Hat System Administration I (RH124 - RHA), v9.3 | Mar 31, 2025 |
+| Cisco | CCNA: Introduction to Networks | May 16, 2025 |
+| Zendesk | Talk / voice | May 9, 2025 |
+| Zendesk | Messaging | Apr 13, 2025 |
+| Zendesk | Foundational Support | Mar 16, 2025 |
+
+[View my issuer-backed badges on Credly](https://www.credly.com/users/harvert-abreu). These are digital training badges, not claims of holding the full Cisco CCNA or Red Hat RHCSA exam-based certifications.
+
 ## Additional learning projects
 
 - **CoreStride** — PC diagnostics and IT education concept in development; source code is private.
@@ -67,4 +81,4 @@ Coursework summaries describe learning projects; source code is not included unl
 
 ## Connect
 
-[LinkedIn — Harvert Abreu](https://www.linkedin.com/in/harvert-abreu-58030b1a5/)
+[LinkedIn — Harvert Abreu](https://www.linkedin.com/in/harvert-abreu-58030b1a5/) · [Credly badge portfolio](https://www.credly.com/users/harvert-abreu)
