@@ -1,60 +1,69 @@
 ![Harvert Abreu — Learn. Build. Solve.](assets/banner.svg)
 
-# Hi, I'm Harvert Abreu
+# Harvert Abreu
 
-**U.S. Army Veteran | IT Student | Networking, Linux Administration & Infrastructure Automation**
+**U.S. Army Veteran | IT Infrastructure & Technical Operations | Networking, Linux & Automation**
 
-I enjoy figuring out how technology works, troubleshooting technical problems, and building tools that make technology easier for people to understand. I bring a hands-on approach to learning and a background in equipment maintenance, team leadership, and operational readiness.
+I enjoy solving technical problems, figuring out why systems fail, and finding ways to make technology more reliable and easier to understand. My background combines Army equipment maintenance and operational readiness with an associate degree in IT and hands-on academic training in networking, Linux administration and infrastructure automation.
 
-## Education
+I'm pursuing early-career **IT support, network operations, systems administration and data center operations** roles while continuing my IT education at UMass Boston.
 
-- **University of Massachusetts Boston** — B.S. in Information Technology, starting Spring 2027
-- **Bunker Hill Community College** — Associate degree in Information Technology, 2026
-
-## Technical coursework and training
-
-| Course | Practical learning focus |
-| --- | --- |
-| Cisco Networking I & II | IP addressing, subnetting, routing, switching and Cisco Packet Tracer labs |
-| Red Hat System Administrator | Linux administration fundamentals, users, permissions, services and command-line tools |
-| Red Hat Enterprise with Ansible | Infrastructure automation and configuration management fundamentals |
-
-These entries reflect completed coursework and training, not claims of professional certification.
-
-## Technical skills and interests
-
-- **Programming and data analysis:** Python, object-oriented programming, pandas, CSV processing and exception handling
-- **Development tools:** Anaconda, Jupyter Notebook, Spyder and SQL Workbench
-- **Databases:** SQL, MySQL, database connectivity and CRUD operations using Python
-- **Web development:** HTML5, CSS, Django and JavaScript fundamentals
-- **Networking:** TCP/IP, subnetting, routing and switching fundamentals; Cisco Packet Tracer
-- **Systems administration:** Red Hat Enterprise Linux coursework, Linux command-line fundamentals, Windows troubleshooting and hardware diagnostics
-- **Infrastructure automation:** Ansible coursework and Python scripting fundamentals
-- **Currently exploring:** Cybersecurity, infrastructure monitoring, and practical AI applications
-
-## Featured portfolio work
+## Featured technical portfolio
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Windows workstation stability case study](case-studies/windows-stability.md) | Evidence collection, crash triage, hypothesis testing, escalation and verification |
-| [System Snapshot](tools/system-snapshot/README.md) | Python fundamentals, command-line design, structured JSON output and unit tests |
-| [Infrastructure Support Lab](labs/infrastructure/README.md) | TCP, subnetting, help desk triage, data center incident and change-control exercises |
+| [Windows workstation stability case study](case-studies/windows-stability.md) | Hardware and Windows troubleshooting, evidence collection, crash triage, escalation and verification |
+| [Infrastructure Support Lab](labs/infrastructure/README.md) | Network diagnostics, subnetting, TCP, simulated help desk tickets and data center incidents |
+| [System Snapshot](tools/system-snapshot/README.md) | Python automation fundamentals, read-only system information, JSON output and unit testing |
 
-My troubleshooting workflow is to document the symptoms, collect evidence, test one hypothesis at a time, and verify the outcome.
+My troubleshooting workflow: document symptoms, collect evidence, test one hypothesis at a time, and verify the outcome.
 
-## Projects
+## Technical foundation
 
-- **CoreStride** — A PC diagnostics and IT education project in development. Source code is currently private.
-- **Personal portfolio website** — A Django project with project management and database integration.
-- **MySQL and Python CRUD application** — Coursework covering database connectivity and creating, reading, updating and deleting records.
-- **Hospital Management System** — Python object-oriented programming and custom exception handling practice.
-- **Urban Pulse Traffic** — CSV data processing and analysis using Python and pandas.
-- **HTML5 and CSS websites** — Coursework covering web page structure, navigation, styling and layout.
+| Discipline | Coursework, tools and practical learning |
+| --- | --- |
+| IT support & hardware | Windows troubleshooting, PC hardware diagnostics, incident documentation |
+| Networking | TCP/IP, subnetting, routing and switching fundamentals, Cisco Packet Tracer |
+| Systems administration | Red Hat Enterprise Linux coursework, Linux command line, users, permissions and services |
+| Infrastructure automation | Ansible coursework, Python scripting and exception handling |
+| Databases & data | SQL, MySQL, SQL Workbench, CRUD, pandas and CSV processing |
+| Development | Anaconda, Jupyter Notebook, Spyder, HTML5, CSS, Django, JavaScript fundamentals |
 
-These coursework summaries describe learning projects; source code is not included unless separately published.
+## Military technical experience
 
-## Connect with me
+**U.S. Army — PATRIOT Operator/Maintainer (14T) | 2014–2021**
 
-I'm seeking early-career help desk, network administration, systems administration and data center operations opportunities. I'm interested in collaborating with people who enjoy building useful technology.
+- Equipment operation, maintenance and readiness in a team-based technical environment.
+- Experience training personnel, documenting work and communicating operational status.
+- A disciplined approach to troubleshooting, accountability and following procedures.
 
-[LinkedIn](https://www.linkedin.com/in/harvert-abreu-58030b1a5/)
+## Education and technical training
+
+- **University of Massachusetts Boston** — B.S. in Information Technology, starting Spring 2027.
+- **Bunker Hill Community College** — Associate degree in Information Technology, 2026.
+- **Cisco Networking I & II** — Networking fundamentals and Packet Tracer labs.
+- **Red Hat System Administrator** — Linux administration coursework.
+- **Red Hat Enterprise with Ansible** — Infrastructure automation coursework.
+
+Coursework and training are listed separately from professional certifications.
+
+## Additional learning projects
+
+- **CoreStride** — PC diagnostics and IT education concept in development; source code is private.
+- **MySQL and Python CRUD application** — Database connectivity and record management.
+- **Hospital Management System** — Python object-oriented programming and custom exception handling.
+- **Urban Pulse Traffic** — CSV data processing and analysis with Python and pandas.
+- **Personal portfolio website** — Django project with project management and database integration.
+- **HTML5 and CSS websites** — Web page structure, navigation, styling and layout.
+
+Coursework summaries describe learning projects; source code is not included unless separately published.
+
+## Currently developing
+
+- Practical network and Linux administration skills through lab exercises.
+- Infrastructure automation and technical documentation.
+- AI-assisted diagnostics and monitoring, with an emphasis on verifying results and protecting sensitive data.
+
+## Connect
+
+[LinkedIn — Harvert Abreu](https://www.linkedin.com/in/harvert-abreu-58030b1a5/)
