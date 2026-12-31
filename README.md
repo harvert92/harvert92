@@ -2,7 +2,7 @@
 
 # Hi, I'm Harvert Abreu
 
-**U.S. Army Veteran | Information Technology Student | Technical Problem Solver**
+**U.S. Army Veteran | IT Student | Networking, Linux Administration & Infrastructure Automation**
 
 I enjoy figuring out how technology works, troubleshooting technical problems, and building tools that make technology easier for people to understand. I bring a hands-on approach to learning and a background in equipment maintenance, team leadership, and operational readiness.
 
@@ -11,12 +11,24 @@ I enjoy figuring out how technology works, troubleshooting technical problems, a
 - **University of Massachusetts Boston** — B.S. in Information Technology, starting Spring 2027
 - **Bunker Hill Community College** — Associate degree in Information Technology, 2026
 
+## Technical coursework and training
+
+| Course | Practical learning focus |
+| --- | --- |
+| Cisco Networking I & II | IP addressing, subnetting, routing, switching and Cisco Packet Tracer labs |
+| Red Hat System Administrator | Linux administration fundamentals, users, permissions, services and command-line tools |
+| Red Hat Enterprise with Ansible | Infrastructure automation and configuration management fundamentals |
+
+These entries reflect completed coursework and training, not claims of professional certification.
+
 ## Technical skills and interests
 
 - **Programming:** Python, HTML, CSS, JavaScript fundamentals
 - **Databases and web development:** MySQL, Django, CRUD applications
-- **IT:** Windows troubleshooting, hardware diagnostics, system administration, and networking fundamentals
-- **Currently exploring:** Cybersecurity, automation, and practical AI applications
+- **Networking:** TCP/IP, subnetting, routing and switching fundamentals; Cisco Packet Tracer
+- **Systems administration:** Red Hat Enterprise Linux coursework, Linux command-line fundamentals, Windows troubleshooting and hardware diagnostics
+- **Infrastructure automation:** Ansible coursework and Python scripting fundamentals
+- **Currently exploring:** Cybersecurity, infrastructure monitoring, and practical AI applications
 
 ## Featured portfolio work
 
@@ -36,6 +48,6 @@ My troubleshooting workflow is to document the symptoms, collect evidence, test 
 
 ## Connect with me
 
-I'm seeking early-career help desk, network administration and data center operations opportunities. I'm interested in collaborating with people who enjoy building useful technology.
+I'm seeking early-career help desk, network administration, systems administration and data center operations opportunities. I'm interested in collaborating with people who enjoy building useful technology.
 
 [LinkedIn](https://www.linkedin.com/in/harvert-abreu-58030b1a5/)
