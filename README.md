@@ -24,6 +24,7 @@ I enjoy figuring out how technology works, troubleshooting technical problems, a
 | --- | --- |
 | [Windows workstation stability case study](case-studies/windows-stability.md) | Evidence collection, crash triage, hypothesis testing, escalation and verification |
 | [System Snapshot](tools/system-snapshot/README.md) | Python fundamentals, command-line design, structured JSON output and unit tests |
+| [Infrastructure Support Lab](labs/infrastructure/README.md) | TCP, subnetting, help desk triage, data center incident and change-control exercises |
 
 My troubleshooting workflow is to document the symptoms, collect evidence, test one hypothesis at a time, and verify the outcome.
 
@@ -35,6 +36,6 @@ My troubleshooting workflow is to document the symptoms, collect evidence, test 
 
 ## Connect with me
 
-I'm interested in early-career IT opportunities, technical troubleshooting, and collaborating with people who enjoy building useful technology.
+I'm seeking early-career help desk, network administration and data center operations opportunities. I'm interested in collaborating with people who enjoy building useful technology.
 
 [LinkedIn](https://www.linkedin.com/in/harvert-abreu-58030b1a5/)
